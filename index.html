@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>GitHub Stats Dashboard</title>
+<link rel="stylesheet" href="./style.css">
+<script src="./script.js" defer></script>
+
+</head>
+<body>
+
+<div class="container">
+  <h1>📊 GitHub Analytics</h1>
+
+  <div class="stats-grid">
+    <!-- Streak Card -->
+    <div class="stat-card streak-card">
+      <div class="card-title">🔥 Coding Streak</div>
+      <img src="https://streak-stats.vercel.app?user=ibadbargir&theme=tokyonight&hide_border=true" alt="GitHub Streak">
+    </div>
+
+    <!-- Top Languages Card -->
+    <div class="stat-card">
+      <div class="card-title">💻 Top Languages</div>
+      <canvas id="topLangChart" width="400" height="400"></canvas>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
