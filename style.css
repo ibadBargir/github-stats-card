@@ -1,0 +1,61 @@
+body {
+    background: #0d1117;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+    padding: 20px;
+    margin: 0;
+  }
+  
+  .container {
+    max-width: 900px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 40px;
+    font-size: 2.8rem;
+    background: linear-gradient(135deg, #58a6ff, #f85149, #7c3aed);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+  
+  .stats-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+  }
+  
+  .stat-card {
+    background: rgba(22, 27, 34, 0.85);
+    border-radius: 15px;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    transition: transform 0.3s;
+  }
+  
+  .stat-card:hover {
+    transform: translateY(-10px) scale(1.02);
+  }
+  
+  .card-title {
+    font-weight: 600;
+    color: #58a6ff;
+    margin-bottom: 15px;
+    font-size: 1.1rem;
+  }
+  
+  .streak-card img {
+    width: 100%;
+    border-radius: 15px;
+  }
+  
+  /* Responsive */
+  @media (max-width: 768px) {
+    h1 { font-size: 2rem; }
+    .stat-card { max-width: 100%; }
+  }
+  
